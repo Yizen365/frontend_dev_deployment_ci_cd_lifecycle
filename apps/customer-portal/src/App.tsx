@@ -8,6 +8,7 @@ function App() {
     <>
       <h1>Complete Monorepo</h1>
       <Button onClick={() => {alert(formatCurrency(123))}}/>
+      <p>This is an Ephemeral feature. Pretty neat right?</p>
     </>
   )
 }
